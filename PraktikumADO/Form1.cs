@@ -31,5 +31,9 @@ namespace PraktikumADO
 
         private void btnConnect_Click(object sender, EventArgs e)
         {
-           
-}
+            try
+            {
+                Koneksi();
+                conn.Open();
+
+            }
