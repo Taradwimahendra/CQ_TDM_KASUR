@@ -21,6 +21,14 @@ namespace PraktikumADO
             InitializeComponent();
         }
 
+        private void koneksiToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            conn = new SqlConnection(
+                "Data Source=TARA\\TARA;Initial Catalog=DBAkademikADO;Integrated Security=True"
+                );
+          
+        }
+
 
 
         private void textBox1_TextChanged(object sender, EventArgs e)
